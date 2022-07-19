@@ -1,0 +1,1 @@
+Welcome to Master Weapon's wiki. Go to the [Recipes](./Recipes) page for the recipes. 
